@@ -5,8 +5,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/umakanth1997"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://medium.com/@aumakanth97"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://github.com/UmakanthA/3d-portfolio/blob/main/public/Umakanth_Ayalasomayajula_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1F4E79?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
-  <a href="https://github.com/UmakanthA/3d-portfolio"><img src="https://img.shields.io/badge/3D%20Portfolio-7C3AED?style=for-the-badge&logo=threedotjs&logoColor=white" alt="3D Portfolio"/></a>
+  <a href="https://umakanth.vercel.app/Umakanth_Ayalasomayajula_Resume.pdf"><img src="https://img.shields.io/badge/Resume-1F4E79?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume"/></a>
+  <a href="https://umakanth.vercel.app"><img src="https://img.shields.io/badge/Live%203D%20Portfolio-umakanth.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Live 3D Portfolio"/></a>
 </p>
 
 <p align="center">
@@ -33,13 +33,13 @@ fun fact:   professional overthinker of who-can-see-what
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/UmakanthA/3d-portfolio"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/union-pacific/architecture.png" alt="Coalesce to dbt modernization"/></a>
+<a href="https://umakanth.vercel.app/#projects"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/union-pacific/architecture.png" alt="Coalesce to dbt modernization"/></a>
 <h3>🚆 Coalesce → dbt Modernization</h3>
 <sub><b>Class I freight railroad · 2026</b></sub><br/>
 Proof of concept setting the path to move <b>~1,000 data products</b> to dbt on Snowflake. Parity accepted by client reviewers, 24 governance rules automated as tests, and Cortex Code skills that turn handovers into tested builds.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/UmakanthA/3d-portfolio"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/victory-capital/architecture.png" alt="Investment data platform"/></a>
+<a href="https://umakanth.vercel.app/#projects"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/victory-capital/architecture.png" alt="Investment data platform"/></a>
 <h3>📈 Investment Data Platform</h3>
 <sub><b>NASDAQ-listed asset manager · 2026</b></sub><br/>
 Legacy investment system and an AWS analytics stack consolidated onto one governed platform. Production Bronze layer, <b>four-tier RBAC</b>, and three-layer PII masking mapped to GLBA and SEC.
@@ -47,13 +47,13 @@ Legacy investment system and an AWS analytics stack consolidated onto one govern
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/UmakanthA/3d-portfolio"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/pec/architecture.png" alt="Smart meter data platform"/></a>
+<a href="https://umakanth.vercel.app/#projects"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/pec/architecture.png" alt="Smart meter data platform"/></a>
 <h3>⚡ Smart Meter Data Platform</h3>
 <sub><b>Largest U.S. electric cooperative · 2025–26</b></sub><br/>
 <b>~150M smart meter records a day</b> into Snowflake with CDC, latency cut from hours to minutes, and Azure Private Link adopted as the reference architecture.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/UmakanthA/3d-portfolio"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/southside/architecture.png" alt="Core banking data platform"/></a>
+<a href="https://umakanth.vercel.app/#projects"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/southside/architecture.png" alt="Core banking data platform"/></a>
 <h3>🏦 Core Banking Data Platform</h3>
 <sub><b>$8.8B public bank · 2026</b></sub><br/>
 <b>10 years</b> of Jack Henry SilverLake history (90+ tables) migrated to the cloud in <b>under 12 weeks</b>, with a passwordless CI/CD pipeline and SSO-governed access.
@@ -61,13 +61,13 @@ Legacy investment system and an AWS analytics stack consolidated onto one govern
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/UmakanthA/3d-portfolio"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/healthcare/architecture.png" alt="Clinical data lake"/></a>
+<a href="https://umakanth.vercel.app/#projects"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/healthcare/architecture.png" alt="Clinical data lake"/></a>
 <h3>🏥 Clinical Data Lake</h3>
 <sub><b>Healthcare · 2024–25</b></sub><br/>
 HIPAA-compliant S3/Athena lake fed from Epic and Cerner via HL7/FHIR: <b>+40%</b> data accessibility, <b>99.9%</b> accuracy.
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/UmakanthA/3d-portfolio"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/fraud/architecture.png" alt="Real-time fraud detection"/></a>
+<a href="https://umakanth.vercel.app/#projects"><img src="https://raw.githubusercontent.com/UmakanthA/3d-portfolio/main/public/assets/projects-screenshots/fraud/architecture.png" alt="Real-time fraud detection"/></a>
 <h3>🛡️ Real-Time Fraud Detection</h3>
 <sub><b>Banking · Infosys</b></sub><br/>
 Streaming fraud detection on <b>Kafka</b> and <b>Spark Structured Streaming</b>, with encryption and access controls on sensitive financial data.
@@ -75,7 +75,7 @@ Streaming fraud detection on <b>Kafka</b> and <b>Spark Structured Streaming</b>,
 </tr>
 </table>
 
-<p align="center"><sub>👉 Click any card to explore the interactive <a href="https://github.com/UmakanthA/3d-portfolio">3D portfolio</a>.</sub></p>
+<p align="center"><sub>👉 Click any card to explore them in my interactive <a href="https://umakanth.vercel.app">3D portfolio</a> · <a href="https://github.com/UmakanthA/3d-portfolio">source</a></sub></p>
 
 ## 🛠️ Tech stack
 
